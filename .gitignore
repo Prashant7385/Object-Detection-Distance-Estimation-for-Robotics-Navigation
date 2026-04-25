@@ -1,0 +1,17 @@
+# Large data and datasets
+raw/
+*.zip
+*.tar.gz
+*.rar
+
+# Training results and logs
+runs/
+
+# Python and notebook artifacts
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
+
+# Weights (optional, commenting out if you want to push small weights)
+# *.pt
+# *.onnx
